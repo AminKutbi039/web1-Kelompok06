@@ -437,3 +437,115 @@ form {
     grid-template-columns:repeat(2,minmax(0,1fr))
   }
 }
+@media(max-width:768px) {
+  .nav-wrap {
+    min-height:68px;
+    flex-wrap:wrap;
+    padding:10px 0
+  }
+  .menu-btn {
+    display:inline-flex;
+    gap:8px;
+    align-items:center
+  }
+  .nav-links {
+    display:none;
+    flex-basis:100%;
+    flex-direction:column;
+    align-items:stretch;
+    gap:0;
+    padding:8px 0 14px
+  }
+  .nav-links.open {
+    display:flex
+  }
+  .nav-links a {
+    padding:10px 4px;
+    border-top:1px solid var(--line)
+  }
+  .hero {
+    padding:54px 0
+  }
+  .section {
+    padding:54px 0
+  }
+  .feature-grid,.gallery-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr))
+  }
+  .footer-grid {
+    align-items:flex-start;
+    flex-direction:column
+  }
+}
+@media(max-width:520px) {
+  .feature-grid,.feature-grid-two,.gallery-grid,.timeline {
+    grid-template-columns:1fr
+  }
+  .hero h1,.page-hero h1 {
+    font-size:2.25rem
+  }
+  .page-hero {
+    padding:44px 0
+  }
+  .section {
+    padding:42px 0
+  }
+  .feature-card {
+    padding:20px
+  }
+  form {
+    padding:19px
+  }
+  .button {
+    width:100%;
+    margin:5px 0
+  }
+}
+/* Rincian biaya servis *
+.fee-section {
+  padding:12px 0 64px
+}
+.fee-card {
+  border-top:4px solid var(--accent)
+}
+.fee-price {
+  font-size:1.8rem;
+  font-weight:800;
+  color:var(--primary);
+  margin:12px 0
+}
+.fee-price span {
+  font-size:.9rem;
+  font-weight:500;
+  color:var(--muted)
+}
+.fee-note {
+  color:var(--muted);
+  font-size:.9rem;
+  margin:18px 0
+}
+.fee-summary {
+  padding:20px;
+  border:1px solid var(--line);
+  border-radius:14px;
+  background:#f7f8fc
+}
+.fee-summary h2 {
+  font-size:1.2rem;
+  margin-bottom:8px
+}
+.fee-line {
+  display:flex;
+  justify-content:space-between;
+  gap:16px;
+  padding:10px 0;
+  border-bottom:1px solid var(--line)
+}
+.fee-total {
+  font-size:1.1rem;
+  border-bottom:0;
+  color:var(--primary)
+}
+.fee-total strong {
+  font-size:1.3rem
+}
