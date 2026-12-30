@@ -82,6 +82,34 @@ document.addEventListener('DOMContentLoaded', () => {
       statusCell.append(badge);
       row.append(statusCell);
 
+      const actionCell = document.createElement('td');
+      actionCell.className = 'text-nowrap';
+      if ((item.status || 'Menunggu') === 'Menunggu') {
+        const process = document.createElement('button');
+        process.type = 'button';
+        process.className = 'btn btn-sm btn-primary me-1 mb-1';
+        process.textContent = 'Proses';
+        process.addEventListener('click', () => updateStatus(item.id, 'Diproses'));
+        const reject = document.createElement('button');
+        reject.type = 'button';
+        reject.className = 'btn btn-sm btn-outline-danger mb-1';
+        reject.textContent = 'Tolak';
+        reject.addEventListener('click', () => updateStatus(item.id, 'Ditolak'));
+        actionCell.append(process, reject);
+      } else if (item.status === 'Diproses') {
+        const finish = document.createElement('button');
+        finish.type = 'button';
+        finish.className = 'btn btn-sm btn-success';
+        finish.textContent = 'Selesai';
+        finish.addEventListener('click', () => updateStatus(item.id, 'Selesai'));
+        actionCell.append(finish);
+      } else {
+        const note = document.createElement('span');
+        note.className = `small fw-semibold ${item.status === 'Selesai' ? 'text-success' : 'text-danger'}`;
+        note.textContent = item.status === 'Selesai' ? 'Servis selesai' : 'Permintaan ditolak';
+        actionCell.append(note);
+      }
+      row.append(actionCell);
       table.append(row);
     });
     count.textContent = `Menampilkan ${filtered.length} dari ${requests.length} permintaan servis.`;
