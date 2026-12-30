@@ -118,5 +118,33 @@ document.addEventListener('DOMContentLoaded', () => {
     addForm.reset(); showToast('Perangkat berhasil ditambahkan.');
   });
 
+  // Bootstrap show.bs.modal menyediakan relatedTarget untuk tombol pemicu modal.
+  document.querySelector('#detailModal').addEventListener('show.bs.modal', (event) => {
+    const trigger = event.relatedTarget;
+    if (!trigger) return;
+    const fields = { detailTeam: 'team', detailLeader: 'leader', detailCategory: 'category', detailStatus: 'status', detailScore: 'score', detailTechnician: 'technician' };
+    Object.entries(fields).forEach(([elementId, dataKey]) => { document.getElementById(elementId).textContent = trigger.dataset[dataKey] || '-'; });
+  });
+  document.querySelector('#deleteModal').addEventListener('show.bs.modal', (event) => {
+    deleteTarget = event.relatedTarget;
+    document.querySelector('#deleteName').textContent = deleteTarget?.dataset.team || '';
+  });
+  document.querySelector('#confirmDelete').addEventListener('click', () => {
+    if (!deleteTarget) return;
+    const targetName = deleteTarget.dataset.team;
+    teams = teams.filter((team) => team.name !== targetName);
+    saveTeams(); renderRows(); deleteTarget = null;
+    bootstrap.Modal.getOrCreateInstance(document.querySelector('#deleteModal')).hide();
+    showToast('Data perangkat berhasil dihapus.');
+  });
+  window.addEventListener('storage', (event) => {
+    if (event.key === registrationsKey || event.key === storageKey) {
+      if (event.key === storageKey) {
+        try { const parsed = JSON.parse(event.newValue || '[]'); if (Array.isArray(parsed)) teams = parsed; } catch (error) { /* Abaikan data rusak. */ }
+      }
+      mergeVerifiedRegistrations();
+      renderRows();
+    }
+  });
   renderRows();
 });
