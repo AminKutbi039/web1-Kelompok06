@@ -64,6 +64,141 @@
      </p>
     </div>
    </section>
+   <section class="section container form-layout">
+    <div>
+     <h2>
+      Hubungi kami
+     </h2>
+     <p class="muted">
+      Informasi kontak berikut merupakan data contoh fiktif.
+     </p>
+     <div class="contact-card">
+      <p>
+       <strong>
+        Email:
+       </strong>
+       halo@fixcare.example.test
+      </p>
+      <p>
+       <strong>
+        Telepon:
+       </strong>
+       0800-0000-0000
+      </p>
+      <p>
+       <strong>
+        Jam operasional:
+       </strong>
+       Senin&ndash;Sabtu, 08.00&ndash;17.00 WIB
+      </p>
+     </div>
+    </div>
+    <form id="registerForm" novalidate="">
+     <div class="form-field">
+      <label for="team">
+       Model / jenis perangkat
+       <span aria-hidden="true">
+        *
+       </span>
+      </label>
+      <input autocomplete="organization" id="team" minlength="3" name="device" placeholder="Contoh: Laptop ASUS VivoBook" required=""/>
+      <small class="field-hint">
+       Minimal 3 karakter.
+      </small>
+     </div>
+     <div class="form-field">
+      <label for="leader">
+       Nama pelanggan
+       <span aria-hidden="true">
+        *
+       </span>
+      </label>
+      <input autocomplete="name" id="leader" name="customer" placeholder="Nama lengkap pelanggan" required=""/>
+     </div>
+     <div class="form-field">
+      <label for="email">
+       Email
+       <span aria-hidden="true">
+        *
+       </span>
+      </label>
+      <input autocomplete="email" id="email" name="email" required="" type="email"/>
+     </div>
+     <div class="form-field">
+      <label for="phone">
+       Nomor telepon (opsional)
+      </label>
+      <input autocomplete="tel" id="phone" name="phone" pattern="[0-9+() -]{8,18}" type="tel"/>
+     </div>
+     <div class="form-field">
+      <label for="category">
+       Jenis layanan servis
+       <span aria-hidden="true">
+        *
+       </span>
+      </label>
+      <select id="category" name="serviceType" required="">
+       <option value="">
+        Pilih layanan servis
+       </option>
+       <option data-fee="75000" value="software">
+        Instalasi software &mdash; Rp75.000
+       </option>
+       <option data-fee="150000" value="hardware">
+        Perbaikan hardware &mdash; Rp150.000
+       </option>
+       <option data-fee="100000" value="maintenance">
+        Perawatan perangkat &mdash; Rp100.000
+       </option>
+      </select>
+     </div>
+     <div aria-live="polite" class="fee-summary">
+      <h2>
+       Estimasi biaya servis
+      </h2>
+      <p class="muted">
+       Estimasi awal ditampilkan sesuai layanan yang dipilih.
+      </p>
+      <div class="fee-line">
+       <span>
+        Jenis Layanan
+       </span>
+       <strong id="feeCategory">
+        Belum dipilih
+       </strong>
+      </div>
+      <div class="fee-line fee-total">
+       <span>
+        Total biaya
+       </span>
+       <strong id="registrationFee">
+        Rp0
+       </strong>
+      </div>
+      <small class="field-hint">
+       Harga merupakan estimasi ilustratif. Estimasi biaya akhir dikonfirmasi setelah pemeriksaan teknisi.
+      </small>
+     </div>
+     <div class="form-field">
+      <label for="issue">Keluhan / kerusakan perangkat <span aria-hidden="true">*</span></label>
+      <textarea id="issue" name="issue" rows="4" required placeholder="Jelaskan gejala atau masalah perangkat"></textarea>
+     </div>
+     <div class="form-field">
+      <label for="date">
+       Tanggal pengajuan
+       <span aria-hidden="true">
+        *
+       </span>
+      </label>
+      <input id="date" name="date" required="" type="date"/>
+     </div>
+     <button class="button button-primary" type="submit">
+      Kirim permintaan servis
+     </button>
+     <p aria-live="polite" class="form-message" id="formMessage" role="status">
+     </p>
+    </form>
+   </section>
   </main>
   <footer class="site-footer">
    <div class="container footer-grid">
