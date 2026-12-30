@@ -101,5 +101,22 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  addForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    if (!addForm.reportValidity()) return;
+    const name = document.querySelector('#newTeam').value.trim();
+    const leader = document.querySelector('#newLeader').value.trim();
+    const category = document.querySelector('#newCategory').value;
+    if (teams.some((team) => team.name.toLocaleLowerCase('id') === name.toLocaleLowerCase('id'))) {
+      showAlert('Nama perangkat sudah terdaftar. Gunakan nama perangkat yang berbeda.');
+      return;
+    }
+    clearAlert();
+    teams.push({ name, leader, category, status: 'Menunggu', score: 0, technician: 'Belum ditentukan' });
+    saveTeams(); renderRows();
+    bootstrap.Modal.getOrCreateInstance(document.querySelector('#addModal')).hide();
+    addForm.reset(); showToast('Perangkat berhasil ditambahkan.');
+  });
+
   renderRows();
 });
