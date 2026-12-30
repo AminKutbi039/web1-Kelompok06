@@ -1,0 +1,32 @@
+PROPOSAL FIXCARE SERVICE — TEMPLATE PENGISIAN
+
+Tema: Layanan atau jasa servis laptop dan komputer (Tema 6).
+Nama organisasi fiktif: FIXCARE SERVICE.
+
+1. Pengguna sasaran
+- Pengunjung website publik: calon pelanggan yang ingin mengetahui profil layanan, jenis layanan, jadwal, dan cara mendaftar.
+- Pengguna dashboard: admin servis fiktif yang memeriksa antrean servis, status, dan rekapitulasi.
+
+2. Peta situs
+- Website publik: index.html, tentang.html, layanan.html, kontak.html.
+- Dashboard: admin/index.html, admin/data.html, admin/riwayat.html, admin/laporan.html.
+
+3. Wireframe
+Lampirkan sketsa asli kelompok untuk Beranda dan halaman Data Dashboard pada layar ponsel serta desktop.
+
+4. Palet warna dan font
+- Navy: #102f42
+- Teal: #147d83
+- Amber: #f2a64a
+- Font: Inter (Google Fonts), fallback Arial/sans-serif.
+
+5. Pembagian kerja
+- Amin: Beranda, Ringkasan Dashboard, menu ponsel, tema dashboard.
+- Angga: Tentang, Layanan, Laporan, Riwayat Servis.
+- Mira: Kontak, validasi formulir, Data Perangkat.
+NIM diisi masing-masing.
+
+6. Struktur data dashboard
+Model perangkat, nama pelanggan, keluhan, jenis layanan, status perbaikan (Menunggu/Diproses/Selesai/Ditolak), teknisi, dan estimasi biaya.
+
+Catatan: lengkapi identitas kelompok, wireframe, dan pembagian kerja sebelum proposal diserahkan.
