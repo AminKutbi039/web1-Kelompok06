@@ -243,6 +243,131 @@
        </div>
       </div>
      </div>
+     <div aria-hidden="true" aria-labelledby="addTitle" class="modal fade" id="addModal" tabindex="-1">
+      <div class="modal-dialog">
+       <form class="modal-content" id="addForm">
+        <div class="modal-header">
+         <h2 class="modal-title fs-5" id="addTitle">
+          Tambah antrean servis
+         </h2>
+         <button aria-label="Tutup" class="btn-close" data-bs-dismiss="modal" type="button">
+         </button>
+        </div>
+        <div class="modal-body">
+         <div class="mb-3">
+          <label class="form-label" for="newTeam">
+           Nama perangkat
+          </label>
+          <input class="form-control" id="newTeam" minlength="2" required=""/>
+         </div>
+         <div class="mb-3">
+          <label class="form-label" for="newLeader">
+           Nama pelanggan
+          </label>
+          <input class="form-control" id="newLeader" required=""/>
+         </div>
+         <div>
+          <label class="form-label" for="newCategory">
+           Jenis layanan
+          </label>
+          <select class="form-select" id="newCategory">
+           <option>
+            Instalasi software
+           </option>
+           <option>
+            Perawatan perangkat
+           </option>
+           <option>
+            Perbaikan hardware
+           </option>
+          </select>
+         </div>
+        </div>
+        <div class="modal-footer">
+         <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">
+          Batal
+         </button>
+         <button class="btn btn-primary" type="submit">
+          Simpan Perangkat
+         </button>
+        </div>
+       </form>
+      </div>
+     </div>
+     <div aria-hidden="true" aria-labelledby="detailTitle" class="modal fade" id="detailModal" tabindex="-1">
+      <div class="modal-dialog">
+       <div class="modal-content">
+        <div class="modal-header">
+         <h2 class="modal-title fs-5" id="detailTitle">
+          Detail servis
+         </h2>
+         <button aria-label="Tutup" class="btn-close" data-bs-dismiss="modal" type="button">
+         </button>
+        </div>
+        <div class="modal-body">
+         <dl class="row mb-0">
+          <dt class="col-4">
+           Nama Perangkat
+          </dt>
+          <dd class="col-8" id="detailTeam">
+          </dd>
+          <dt class="col-4">
+           Nama Pelanggan
+          </dt>
+          <dd class="col-8" id="detailLeader">
+          </dd>
+          <dt class="col-4">
+           Jenis layanan
+          </dt>
+          <dd class="col-8" id="detailCategory">
+          </dd>
+          <dt class="col-4">
+           Status
+          </dt>
+          <dd class="col-8" id="detailStatus">
+          </dd>
+          <dt class="col-4">
+           Estimasi biaya (Rp)
+          </dt>
+          <dd class="col-8" id="detailScore">
+          </dd>
+          <dt class="col-4">
+           Teknisi
+          </dt>
+          <dd class="col-8" id="detailTechnician">
+          </dd>
+         </dl>
+        </div>
+       </div>
+      </div>
+     </div>
+     <div aria-hidden="true" aria-labelledby="deleteTitle" class="modal fade" id="deleteModal" tabindex="-1">
+      <div class="modal-dialog">
+       <div class="modal-content">
+        <div class="modal-header">
+         <h2 class="modal-title fs-5" id="deleteTitle">
+          Konfirmasi Hapus
+         </h2>
+         <button aria-label="Tutup" class="btn-close" data-bs-dismiss="modal" type="button">
+         </button>
+        </div>
+        <div class="modal-body">
+         Yakin ingin menghapus perangkat
+         <strong id="deleteName">
+         </strong>
+         ?
+        </div>
+        <div class="modal-footer">
+         <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">
+          Batal
+         </button>
+         <button class="btn btn-danger" id="confirmDelete" type="button">
+          Hapus
+         </button>
+        </div>
+       </div>
+      </div>
+     </div>
     </main>
    </div>
   </div>
