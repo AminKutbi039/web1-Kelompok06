@@ -5,9 +5,9 @@ Proyek tugas akhir mata kuliah **Pemrograman Web 1 (TIF1303)** dengan tema 6: la
 ## Anggota kelompok
 
 Isi sesuai kelompok sebenarnya sebelum dikumpulkan:
-- Amin: `[Nama lengkap]` - `[NIM]`
-- Angga: `[Nama lengkap]` - `[NIM]`
-- Mira: `[Nama lengkap]` - `[NIM]`
+`[Muhammad Amin Kutbi]` - `[2510010066]`
+`[Angga Kurniawan]` - `[2510010218]`
+`[Miracle Yuanita Molek]` - `[2510010013]`
 
 ## Peta halaman
 
