@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html data-bs-theme="light" lang="id">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="Riwayat servis pelanggan FIXCARE SERVICE" name="description"/>
+  <title>
+   Riwayat Servis | FIXCARE Admin
+  </title>
+  <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet"/>
+  <link href="css/admin.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <a class="visually-hidden-focusable p-2" href="#mainContent">
+   Lewati ke konten
+  </a>
+  <nav class="navbar navbar-expand-lg bg-body border-bottom sticky-top">
+   <div class="container-fluid px-3 px-lg-4">
+    <button aria-controls="adminSidebar" aria-label="Buka menu admin" class="btn btn-outline-primary d-lg-none me-2" data-bs-target="#adminSidebar" data-bs-toggle="offcanvas" type="button">
+     ☰
+    </button>
+    <a class="navbar-brand brand-admin" href="index.html">
+     FIXCARE
+     <span>
+      ADMIN
+     </span>
+    </a>
+    <button aria-controls="topNavbar" aria-expanded="false" aria-label="Buka navigasi atas" class="navbar-toggler" data-bs-target="#topNavbar" data-bs-toggle="collapse" type="button">
+     <span class="navbar-toggler-icon">
+     </span>
+    </button>
+    <div class="collapse navbar-collapse" id="topNavbar">
+     <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+      <li class="nav-item">
+       <a class="nav-link" href="../index.html">
+        Lihat Website
+       </a>
+      </li>
+      <li class="nav-item dropdown">
+       <button aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" type="button">
+        Admin Demo
+       </button>
+       <ul class="dropdown-menu dropdown-menu-end">
+        <li>
+         <span class="dropdown-item-text">
+          Mode demonstrasi
+         </span>
+        </li>
+        <li>
+         <hr class="dropdown-divider"/>
+        </li>
+        <li>
+         <button class="dropdown-item" id="themeToggle" type="button">
+          Ganti tema terang/gelap
+         </button>
+        </li>
+       </ul>
+      </li>
+     </ul>
+    </div>
+   </div>
+  </nav>
+  <div class="container-fluid">
+   <div class="row">
+    <aside aria-labelledby="sidebarTitle" class="offcanvas-lg offcanvas-start admin-sidebar col-lg-2" id="adminSidebar" tabindex="-1">
+     <div class="offcanvas-header d-lg-none">
+      <h2 class="offcanvas-title h5" id="sidebarTitle">
+       Menu Admin
+      </h2>
+      <button aria-label="Tutup menu" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#adminSidebar" type="button">
+      </button>
+     </div>
+     <div class="offcanvas-body d-flex flex-column">
+      <nav aria-label="Navigasi dashboard" class="admin-navigation">
+       <a class="admin-nav-link" href="index.html">
+        Ringkasan
+       </a>
+       <a class="admin-nav-link" href="data.html">
+        Antrean Servis
+       </a>
+       <a class="admin-nav-link" href="laporan.html">
+        Laporan
+       </a>
+       <a aria-current="page" class="admin-nav-link active" href="riwayat.html">
+        Riwayat Servis
+       </a>
+       <a class="admin-nav-link sidebar-back" href="../index.html">
+        &larr; Kembali ke website
+       </a>
+      </nav>
+     </div>
+    </aside>
+    <main class="col-lg-10 admin-main p-3 p-md-4" id="mainContent">
+     <div class="page-heading">
+      <div>
+       <p class="text-uppercase small fw-bold text-primary mb-1">
+        Permintaan Servis
+       </p>
+       <h1 class="h2 mb-1">
+        Riwayat Servis
+       </h1>
+       <p class="text-secondary mb-0">
+        Daftar servis yang dikirim melalui formulir website FIXCARE.
+       </p>
+      </div>
+      <span class="badge text-bg-info">
+       Data demo browser
+      </span>
+     </div>
+     <div class="row g-3 mb-4">
+      <div class="col-12 col-md-4">
+       <article class="card stat-card h-100">
+        <div class="card-body">
+         <p class="text-secondary mb-1">
+          Total permintaan
+         </p>
+         <p class="display-6 fw-bold mb-0" id="totalRegistrations">
+          0
+         </p>
+        </div>
+       </article>
+      </div>
+      <div class="col-12 col-md-4">
+       <article class="card stat-card h-100">
+        <div class="card-body">
+         <p class="text-secondary mb-1">
+          Menunggu pemeriksaan
+         </p>
+         <p class="display-6 fw-bold mb-0" id="pendingRegistrations">
+          0
+         </p>
+        </div>
+       </article>
+      </div>
+      <div class="col-12 col-md-4">
+       <article class="card stat-card h-100">
+        <div class="card-body">
+         <p class="text-secondary mb-1">
+          Total biaya servis
+         </p>
+         <p class="h3 fw-bold mb-0" id="totalFees">
+          Rp0
+         </p>
+        </div>
+       </article>
+      </div>
+     </div>
+     <section class="card">
+      <div class="card-body">
+       <div class="d-flex flex-column flex-lg-row justify-content-between gap-3 mb-3">
+        <div>
+         <h2 class="h5 mb-1">
+          Data antrean servis masuk
+         </h2>
+         <p class="small text-secondary mb-0">
+          Gunakan pencarian dan filter. Ubah status untuk memantau pemeriksaan dan pengerjaan perangkat.
+         </p>
+        </div>
+        <a class="btn btn-outline-primary align-self-lg-start" href="../kontak.html">
+         + Formulir Permintaan Servis
+        </a>
+       </div>
+       <div class="row g-2 mb-3">
+        <div class="col-12 col-md-7">
+         <label class="form-label" for="historySearch">
+          Cari perangkat, nama pelanggan, atau kode servis
+         </label>
+         <input class="form-control" id="historySearch" placeholder="Contoh: ASUS VivoBook atau FS-12345678" type="search"/>
+        </div>
+        <div class="col-12 col-md-5">
+         <label class="form-label" for="historyStatus">
+          Filter status
+         </label>
+         <select class="form-select" id="historyStatus">
+          <option value="all">
+           Semua status
+          </option>
+          <option value="Menunggu">
+           Menunggu
+          </option>
+          <option value="Diproses">
+           Diproses
+          </option>
+          <option value="Selesai">
+           Selesai
+          </option>
+          <option value="Ditolak">
+           Ditolak
+          </option>
+         </select>
+        </div>
+       </div>
+       <p aria-live="polite" class="small text-secondary" id="historyCount">
+        Menampilkan 0 permintaan servis.
+       </p>
+       <div class="table-responsive">
+        <table class="table table-hover align-middle">
+         <caption class="caption-top">
+          Riwayat servis FIXCARE SERVICE. Data disimpan pada browser yang digunakan.
+         </caption>
+         <thead class="table-light">
+          <tr>
+           <th scope="col">
+            Kode
+           </th>
+           <th scope="col">
+            Nama Perangkat
+           </th>
+           <th scope="col">
+            Nama Pelanggan
+           </th>
+           <th scope="col">
+            Jenis Layanan
+           </th>
+           <th scope="col">
+            Tanggal
+           </th>
+           <th scope="col">
+            Estimasi biaya
+           </th>
+           <th scope="col">
+            Status
+           </th>
+           <th scope="col">
+            Aksi
+           </th>
+          </tr>
+         </thead>
+         <tbody id="historyTable">
+          <tr>
+           <td class="text-center text-secondary py-4" colspan="8">
+            Belum ada permintaan servis.
+           </td>
+          </tr>
+         </tbody>
+        </table>
+       </div>
+       <div class="alert alert-info mb-0" role="note">
+        <strong>
+         Catatan:
+        </strong>
+        Halaman ini merupakan simulasi front-end. Data tersimpan di localStorage browser dan tidak otomatis masuk ke perangkat admin lain atau server.
+       </div>
+      </div>
+     </section>
+    </main>
+   </div>
+  </div>
+  <script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+  </script>
+  <script defer="" src="js/admin.js">
+  </script>
+  <script defer="" src="js/riwayat.js">
+  </script>
+ </body>
+</html>
+
