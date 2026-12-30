@@ -366,3 +366,74 @@ th[scope=col] {
   padding:20px;
   border-radius:14px
 }
+.contact-card p:last-child {
+  margin-bottom:0
+}
+form {
+  display:grid;
+  gap:17px;
+  max-width:720px;
+  background:#fff;
+  padding:26px;
+  border-radius:var(--radius);
+  border:1px solid var(--line);
+  box-shadow:var(--shadow)
+}
+.form-field label {
+  display:block;
+  font-weight:700;
+  margin-bottom:7px
+}
+.form-field input,.form-field select {
+  width:100%;
+  min-height:48px;
+  padding:10px 12px;
+  border:1px solid #c9ceda;
+  border-radius:9px;
+  font:inherit;
+  background:#fff
+}
+.field-hint {
+  display:block;
+  color:var(--muted);
+  font-size:.84rem;
+  margin-top:5px
+}
+.form-message {
+  margin:0;
+  padding:0
+}
+.form-message.success {
+  padding:12px;
+  border-radius:10px;
+  background:#e5f8f1;
+  color:#075e45
+}
+.form-message.error {
+  padding:12px;
+  border-radius:10px;
+  background:#fff0f0;
+  color:#9b1c1c
+}
+.skip-link {
+  position:absolute;
+  left:-9999px
+}
+.skip-link:focus {
+  left:12px;
+  top:12px;
+  z-index:100;
+  background:#fff;
+  padding:10px
+}
+@media(max-width:900px) {
+  .hero-grid,.split-layout,.form-layout {
+    grid-template-columns:1fr
+  }
+  .hero-visual {
+    max-width:680px
+  }
+  .timeline {
+    grid-template-columns:repeat(2,minmax(0,1fr))
+  }
+}
