@@ -5,13 +5,14 @@
 ## Minggu ke-1 (isi tanggal)
 | Anggota | Yang dikerjakan | Kendala | Rencana minggu depan |
 |---|---|---|---|
-| Amin | [
+| Amin 
 
-Mengembangkan bagian assets, mengatur tampilan website, membuat dan menyesuaikan struktur CSS, serta membantu integrasi halaman website.] | [Penyesuaian tampilan antarhalaman dan pengaturan desain agar konsisten.] | [Melanjutkan integrasi tampilan dan memperbaiki responsivitas website.] |
-| Angga | [
+Mengembangkan bagian assets, mengatur tampilan website, membuat dan menyesuaikan struktur CSS, serta membantu integrasi halaman website. Penyesuaian tampilan antarhalaman dan pengaturan desain agar konsisten  [Melanjutkan integrasi tampilan dan memperbaiki responsivitas website.
+| Angga 
 
-Mengembangkan halaman layanan dan tentang, serta mulai mengerjakan bagian dashboard admin dan tampilan laporan.] | [Penyesuaian struktur halaman dan tampilan dashboard.] | [Melanjutkan pengembangan dashboard dan menyempurnakan halaman laporan.] |
-| Mira | [Mengembangkan formulir permintaan servis, validasi input, serta bagian pengelolaan data pada dashboard.] | [Penyesuaian validasi formulir dan pengelolaan data agar berjalan dengan baik.] | [Melanjutkan fitur pencarian, filter, dan pengelolaan data.] |
+Mengembangkan halaman layanan dan tentang, serta mulai mengerjakan bagian dashboard admin dan tampilan laporan.  Penyesuaian struktur halaman dan tampilan dashboard.  Melanjutkan pengembangan dashboard dan menyempurnakan halaman laporan.
+
+| Mira Mengembangkan formulir permintaan servis, validasi input, serta bagian pengelolaan data pada dashboard. Penyesuaian validasi formulir dan pengelolaan data agar berjalan dengan baik.Melanjutkan fitur pencarian, filter, dan pengelolaan data. 
 
 Keputusan perangkat minggu ini: [Kelompok menggunakan HTML5, CSS3, dan JavaScript untuk website utama. Dashboard admin menggunakan Bootstrap 5.3.3. Tema yang dipilih adalah FIXCARE SERVICE, yaitu layanan jasa servis laptop dan komputer.].
 
