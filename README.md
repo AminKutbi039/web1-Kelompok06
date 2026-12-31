@@ -100,3 +100,8 @@ Proyek ini adalah antarmuka front-end demonstrasi. Tidak ada server, basis data,
 - Saat status menjadi `Diproses` atau `Selesai`, perangkat otomatis disinkronkan ke halaman Antrean Servis.
 - Permintaan yang ditolak tidak dimasukkan ke daftar pengerjaan.
 - Sinkronisasi ini menggunakan `localStorage`, sehingga berlaku pada browser/perangkat yang sama dan belum tersambung ke server.
+
+# Link Pengumpulan Tugas Kelompok
+- https://youtu.be/BxZcZ_UzX8k?si=U1jlr5IqNxglixKb (YouTube)
+- https://aminkutbi039.github.io/web1-Kelompok06/ (GitHub Pages)
+- https://github.com/AminKutbi039/web1-Kelompok06 (Repository GitHub)
