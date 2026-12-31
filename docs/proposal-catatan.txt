@@ -21,9 +21,9 @@ Lampirkan sketsa asli kelompok untuk Beranda dan halaman Data Dashboard pada lay
 - Font: Inter (Google Fonts), fallback Arial/sans-serif.
 
 5. Pembagian kerja
-- Amin: Beranda, Ringkasan Dashboard, menu ponsel, tema dashboard.
-- Angga: Tentang, Layanan, Laporan, Riwayat Servis.
-- Mira: Kontak, validasi formulir, Data Perangkat.
+- Muhammad Amin Kutbi-2510010066: Beranda, Ringkasan Dashboard, menu ponsel, tema dashboard.
+- Angga Kurniawan-2510010218 : Tentang, Layanan, Laporan, Riwayat Servis.
+- Miracle Yuanita Molek-2510010013: Kontak, validasi formulir, Data Perangkat.
 NIM diisi masing-masing.
 
 6. Struktur data dashboard
